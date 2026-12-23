@@ -1,0 +1,17 @@
+body {
+    background: #010104;
+}
+
+canvas {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+input::file-selector-button {
+    background-color: #010104;
+    color: #ebe9fc;
+    border: 3px solid;
+    border-radius: 8px;
+    border-color:#2d238a
+}
