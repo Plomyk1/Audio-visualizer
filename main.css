@@ -1,11 +1,15 @@
 body {
-    background: #010104;
+    min-height: 100vh;
+    background-image: radial-gradient(circle 30vw at 80% 20%, #0f0f3c, #010104);
+    font-family: "Hunnin", sans-serif;
+    font-size: min(18px);
+    color: #ebe9fc;
 }
 
 canvas {
     position: fixed;
-    bottom: 0;
-    left: 0;
+    bottom: 0px;
+    left: 0px;
 }
 
 input::file-selector-button {
@@ -14,4 +18,9 @@ input::file-selector-button {
     border: 3px solid;
     border-radius: 8px;
     border-color:#2d238a
+}
+
+#center {
+    display: table;
+    margin: auto;
 }
